@@ -1,0 +1,12 @@
+{
+  "name": "the-big-council",
+  "version": "0.1.0",
+  "description": "Blind second opinions from other AI model families before risky or irreversible actions",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "the-big-council": {
+      "httpUrl": "https://thebigcouncil.com/mcp",
+      "timeout": 30000
+    }
+  }
+}

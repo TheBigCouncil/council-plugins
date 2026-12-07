@@ -1,0 +1,18 @@
+# The Big Council for Codex CLI.
+# Append this to ~/.codex/config.toml (or run:
+#   codex mcp add the-big-council --url https://thebigcouncil.com/mcp
+# which writes the same entry).
+#
+# Codex supports Streamable HTTP MCP servers natively via `url`; no bridge
+# is needed. The consult tool needs no token, so no bearer_token_env_var.
+
+[mcp_servers.the-big-council]
+url = "https://thebigcouncil.com/mcp"
+
+# Fallback for older Codex builds without Streamable HTTP support:
+# bridge the remote server over stdio with mcp-remote (needs Node 18+).
+# Use this block INSTEAD of the one above, not as well.
+#
+# [mcp_servers.the-big-council]
+# command = "npx"
+# args = ["-y", "mcp-remote", "https://thebigcouncil.com/mcp"]

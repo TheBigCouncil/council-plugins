@@ -1,0 +1,15 @@
+{
+  "name": "the-big-council",
+  "description": "Blind second opinions from other AI model families, for coding agents",
+  "owner": {
+    "name": "The Big Council",
+    "url": "https://thebigcouncil.com"
+  },
+  "plugins": [
+    {
+      "name": "the-big-council",
+      "source": "./plugins/the-big-council",
+      "description": "Ask The Big Council for a blind multi-model second opinion before risky or irreversible actions"
+    }
+  ]
+}
